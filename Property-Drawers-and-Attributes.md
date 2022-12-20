@@ -55,6 +55,6 @@ public int health;
 **Usage:**
 
 ```csharp
-`[Disable]`
-`public int health;`
+[Disable]
+public int health;
 ```
