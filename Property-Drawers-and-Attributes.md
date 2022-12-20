@@ -1,5 +1,4 @@
-# Property Drawers and Attributes
-## Button
+# Button
 **Property Drawer Name:** ButtonDrawer
 
 **Attribute Name:** ButtonAttribute
@@ -17,7 +16,7 @@ public void foo(){...}
 ***
 
 
-## Disable On Play
+# Disable On Play
 **Property Drawer Name:** DisableOnPlayPropertyDrawer
 
 **Attribute Name:** DisableOnPlayAttribute
@@ -46,7 +45,7 @@ public int health;
 
 ***
 
-## Disable
+# Disable
 **Property Drawer Name:** DisablePropertyDrawer
 
 **Attribute Name:** DisableAttribute
