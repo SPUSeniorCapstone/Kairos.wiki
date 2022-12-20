@@ -1,1 +1,1 @@
-Welcome to the Kairos wiki!
+Hey team, looking for something thats been documented?
