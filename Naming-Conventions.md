@@ -1,6 +1,7 @@
 This is a list of simple naming conventions used in this project. Follow the style of the word following each item.
 
 # Classes and Structs
+## item
 **Identifier Type** | **Style**
 ---|---
 Name | CamelCase
