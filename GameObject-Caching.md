@@ -40,3 +40,25 @@ public class GameController
     private TestController testController;
 }
 ```
+
+### Static Caching
+_This should only be used in absolutely necessary situations_
+The other way to make an object global is to statically cache a reference to the object as a static variable in the class itself. Then the object can be accessed from any script by calling on the static variable. This should be used sparingly, since the GameController should handle managing static references in most situations.
+
+Example:
+```c#
+public class TestController
+{
+    public static TestController Main{
+        get
+        {
+            if(main == null)
+            {
+                main = GameObject.FindObjectOfType<TestController>();
+            {
+            return main;
+        }
+    }
+    private TestController main;
+}
+```
